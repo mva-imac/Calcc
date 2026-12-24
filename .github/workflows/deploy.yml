@@ -21,25 +21,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Install dependencies
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --legacy-peer-deps
           else
-            npm install
+            npm install --legacy-peer-deps
           fi
 
       - name: Run type check and unit tests
         run: |
           npm run lint
-          npx tsx --test src/utils/mathEngine.test.ts src/utils/advancedMath.test.ts src/utils/lockerTrigger.test.ts
+          npx --no-install tsx --test src/utils/mathEngine.test.ts src/utils/advancedMath.test.ts src/utils/lockerTrigger.test.ts
 
       - name: Configure Pages base path
         id: basepath
