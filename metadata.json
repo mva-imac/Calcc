@@ -1,0 +1,6 @@
+{
+  "name": "Radian FX",
+  "description": "Offline-ready scientific calculator with symbolic math evaluation, 2D graphing, calculus solvers, matrix algebra, statistical regression, and unit conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#0B0E17"/>
+  <rect x="64" y="64" width="384" height="384" rx="56" fill="#131A29" stroke="#232E45" stroke-width="8"/>
+  <rect x="108" y="108" width="296" height="96" rx="18" fill="#090D16" stroke="#2A3752" stroke-width="4"/>
+  <text x="380" y="176" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="56" font-weight="600">π</text>
+  <rect x="108" y="236" width="84" height="68" rx="14" fill="#1B2438"/>
+  <rect x="214" y="236" width="84" height="68" rx="14" fill="#1B2438"/>
+  <rect x="320" y="236" width="84" height="68" rx="14" fill="#1B2438"/>
+  <rect x="108" y="324" width="84" height="68" rx="14" fill="#1B2438"/>
+  <rect x="214" y="324" width="84" height="68" rx="14" fill="#1B2438"/>
+  <rect x="320" y="324" width="84" height="68" rx="14" fill="#0284C7"/>
+  <path d="M132 270h36M150 252v36" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M238 270h36" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M346 254l32 32M378 254l-32 32" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M134 358h32" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="150" cy="342" r="4.5" fill="#CBD5E1"/>
+  <circle cx="150" cy="374" r="4.5" fill="#CBD5E1"/>
+  <path d="M238 358h36M256 340v36" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" transform="rotate(45 256 358)"/>
+  <path d="M344 348h36M344 368h36" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+</svg>
